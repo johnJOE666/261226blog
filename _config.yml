@@ -1,0 +1,16 @@
+title: freesite.cc.cd
+description: 分享知识和经验的小站站，希望能在历史长河中激起一圈圈微小的涟漪
+lang: zh-CN
+timezone: Asia/Shanghai
+url: ""
+baseurl: ""
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
