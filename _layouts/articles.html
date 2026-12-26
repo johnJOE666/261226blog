@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<section class="intro compact">
+  <div class="kicker">THE JOURNAL</div>
+  <h1>文章</h1>
+  <p>记录观察，整理知识，让思考留下痕迹。</p>
+</section>
+<section class="article-list">
+  {% assign posts = site.posts %}
+  {% for post in posts %}
+    <article class="article-card">
+      {% if post.cover %}<a class="cover-link" href="{{ post.url | relative_url }}"><img class="cover" src="{{ post.cover | relative_url }}" alt="{{ post.title | escape }}"></a>{% endif %}
+      <div class="article-meta">{{ post.date | date: "%Y.%m.%d" }}{% if post.category %} · {{ post.category }}{% endif %}</div>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      {% if post.excerpt %}<p>{{ post.excerpt | strip_html }}</p>{% endif %}
+      <a class="read-more" href="{{ post.url | relative_url }}">阅读全文 →</a>
+    </article>
+  {% else %}
+    <div class="empty">文章栏目 · 暂无内容</div>
+  {% endfor %}
+</section>
