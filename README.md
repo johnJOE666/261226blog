@@ -1,6 +1,6 @@
 # 素页｜GitHub Pages + Pages CMS
 
-这是一个可直接放入 GitHub 仓库的 Jekyll 博客项目。保留原有的白底、浅薄荷绿大马士革纹理，以及“观察与理解 / 知识与行动”首页结构。
+这是一个可直接放入 GitHub 仓库的 Jekyll 博客项目。保留原有的白底、浅薄荷绿大马士革纹理。首页介绍文字下方展示 `assets/images/home-hero.webp`。主图下方的联系邮箱写在 `_config.yml` 的 `email` 中，点击即可发信。
 
 ## 方案说明
 
@@ -8,6 +8,7 @@
 - 可视化后台：Pages CMS（https://app.pagescms.org/）
 - 文章：Markdown 文件，保存在 `_posts/`
 - 图片：保存在 `assets/images/`
+- 背景纹理：`assets/images/damascus-pattern.webp`，由 `assets/css/style.css` 引用
 - 发布：Pages CMS 保存后提交到 GitHub；GitHub Actions 自动构建并部署
 - 后台权限：由 GitHub 仓库写入权限控制。请只给可信任的账号写入权限。
 
@@ -47,3 +48,4 @@
 - 文章和图片保存在 GitHub 仓库中。不要上传身份证件、私人资料、未获授权的图片或其他敏感内容。
 - Pages CMS 的配置格式和功能可能更新；若后台提示配置字段不兼容，以 Pages CMS 当前官方文档为准：https://pagescms.org/docs/
 - 当前没有预置示例文章，因此文章列表初始显示“暂无内容”。
+- 全站背景使用 `assets/images/damascus-pattern.webp`。更换背景时上传新的 WebP，并确认 `assets/css/style.css` 中的文件名一致。原 PNG 仅作源图保留，页面不再加载它。

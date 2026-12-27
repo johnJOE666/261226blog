@@ -7,17 +7,14 @@ layout: default
   <h1>简单的形式，深刻而有用的内容</h1>
   <p>让值得思考的东西，安静地呈现。</p>
 </section>
-<section class="panels">
-  <a class="panel" href="{{ '/articles/' | relative_url }}">
-    <span class="number">01 / 思考</span>
-    <h2>观察与理解</h2>
-    <p>从日常现象出发，试着看见事物背后的结构、逻辑与联系。</p>
-    <div class="foot">观察 · 分析 · 思辨</div>
-  </a>
-  <a class="panel" href="{{ '/articles/' | relative_url }}">
-    <span class="number">02 / 实践</span>
-    <h2>知识与行动</h2>
-    <p>把有价值的知识整理成可以使用的工具，让理解通向实践。</p>
-    <div class="foot">知识 · 方法 · 应用</div>
+<section class="hero">
+  <a href="{{ '/articles/' | relative_url }}">
+    <img src="{{ '/assets/images/home-hero.webp' | relative_url }}" alt="赛道上的红色赛车与后方银色赛车" width="1024" height="300">
   </a>
 </section>
+{% if site.email %}
+<section class="contact">
+  <span class="contact-label">联系方式</span>
+  <a class="contact-mail" href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>
+</section>
+{% endif %}

@@ -8,10 +8,10 @@
   {% seo %}
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
-<body>
+<body{% if (page.layout == 'home' or page.url == '/') and site.email %} class="home"{% endif %}>
   <header class="top">
     <nav class="nav">
-      <a class="brand" href="{{ '/' | relative_url }}">素页<small>PLAIN WORDS · QUIET THOUGHTS</small></a>
+      <a class="brand" href="{{ '/' | relative_url }}">freesite.cc.cd<small>免费资源信息分享站</small></a>
       <div class="links">
         <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>首页</a>
         <a href="{{ '/articles/' | relative_url }}" {% if page.url contains '/articles' or page.layout == 'post' %}class="active"{% endif %}>文章</a>
@@ -19,6 +19,6 @@
     </nav>
   </header>
   <main id="content">{{ content }}</main>
-  <footer>素页 · 留白之中，自有内容</footer>
+  <footer>freesite.cc.cd · 免费资源信息分享站</footer>
 </body>
 </html>
