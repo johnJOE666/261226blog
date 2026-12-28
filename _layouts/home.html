@@ -2,14 +2,13 @@
 layout: default
 ---
 <section class="intro">
-  <div class="kicker">分享知识和经验的小站站，希望能在历史长河中激起一圈圈微小的涟漪
-</div>
-  <h1>简单的形式，深刻而有用的内容</h1>
-  <p>让值得思考的东西，安静地呈现。</p>
+  <div class="kicker">{{ site.tagline }}</div>
+  <h1>分享知识和经验的小小站点</h1>
+  <p>希望能在历史长河中激起一点微小的涟漪</p>
 </section>
 <section class="hero">
   <a href="{{ '/articles/' | relative_url }}">
-    <img src="{{ '/assets/images/home-hero.webp' | relative_url }}" alt="赛道上的红色赛车与后方银色赛车" width="1024" height="300">
+    <img src="{{ '/assets/images/home-hero.webp' | relative_url }}" alt="赛道上的红色赛车与后方银色赛车" width="1024" height="300" fetchpriority="high">
   </a>
 </section>
 {% if site.email %}

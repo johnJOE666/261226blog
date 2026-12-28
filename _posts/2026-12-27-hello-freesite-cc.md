@@ -1,12 +1,20 @@
 ---
 title: Hello freesite.cc
+slug: hello-freesite-cc
 date: 2026-12-26
 category: 文章
 excerpt: Hello freesite.cc.cd
-cover: /assets/images/金属粉末素材.png
-tags: Hello, freesite.cc
+description: 这是 freesite.cc.cd 的第一篇文章。站点从此开始持续更新，也欢迎通过邮箱交流和投稿。
+image: /assets/images/metal-powder.webp
+cover: /assets/images/metal-powder.webp
+tags:
+  - Hello
+  - freesite.cc
+redirect_from:
+  - /文章/2026/12/26/hello-freesite-cc/
+  - /文章/2026/12/26/hello-freesite-cc
 ---
-Hello, [freesite.cc.cd](http://freesite.cc)
+Hello, [freesite.cc.cd](https://freesite.cc.cd/)
 
 这是我的第一篇文章。从此以后我将会持续更新站点，请诸位多多关照。
 

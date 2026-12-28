@@ -2,14 +2,16 @@
 layout: default
 ---
 <section class="intro compact">
+  <h1 class="visually-hidden">文章</h1>
   <p>记录观察，整理知识，让思考留下痕迹。</p>
 </section>
 <section class="article-list">
   {% assign posts = site.posts %}
   {% for post in posts %}
+    {% assign cover_image = post.image | default: post.cover %}
     <article class="article-card">
-      {% if post.cover %}<a class="cover-link" href="{{ post.url | relative_url }}"><img class="cover" src="{{ post.cover | relative_url }}" alt="{{ post.title | escape }}"></a>{% endif %}
-      <div class="article-meta">{{ post.date | date: "%Y.%m.%d" }}{% if post.category %} · {{ post.category }}{% endif %}</div>
+      {% if cover_image %}<a class="cover-link" href="{{ post.url | relative_url }}"><img class="cover" src="{{ cover_image | relative_url }}" alt="{{ post.title | escape }}" loading="lazy"></a>{% endif %}
+      <div class="article-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>{% if post.category %} · {{ post.category }}{% endif %}</div>
       <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
       {% if post.excerpt %}<p>{{ post.excerpt | strip_html }}</p>{% endif %}
       <a class="read-more" href="{{ post.url | relative_url }}">阅读全文 →</a>

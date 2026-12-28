@@ -1,13 +1,34 @@
 ---
 layout: default
 ---
+{% assign cover_image = page.image | default: page.cover %}
 <article class="post">
   <a class="back-link" href="{{ '/articles/' | relative_url }}">← 返回文章</a>
   <header class="post-header">
-    <div class="article-meta">{{ page.date | date: "%Y.%m.%d" }}{% if page.category %} · {{ page.category }}{% endif %}</div>
+    <div class="article-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>{% if page.category %} · {{ page.category }}{% endif %}</div>
     <h1>{{ page.title }}</h1>
     {% if page.excerpt %}<p class="post-excerpt">{{ page.excerpt }}</p>{% endif %}
-    {% if page.cover %}<img class="post-cover" src="{{ page.cover | relative_url }}" alt="{{ page.title | escape }}">{% endif %}
+    {% if page.tags %}
+      {% assign tag_line = page.tags | join: ", " %}
+      {% assign tag_items = tag_line | split: "," %}
+      <ul class="tag-list">
+        {% for tag in tag_items %}
+          {% assign tag_name = tag | strip %}
+          {% if tag_name != "" %}<li>{{ tag_name }}</li>{% endif %}
+        {% endfor %}
+      </ul>
+    {% endif %}
+    {% if cover_image %}<img class="post-cover" src="{{ cover_image | relative_url }}" alt="{{ page.title | escape }}">{% endif %}
   </header>
   <div class="post-content">{{ content }}</div>
+  {% if page.previous.url or page.next.url %}
+  <nav class="post-nav" aria-label="相邻文章">
+    {% if page.previous.url %}
+      <a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>
+    {% endif %}
+    {% if page.next.url %}
+      <a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>
+    {% endif %}
+  </nav>
+  {% endif %}
 </article>

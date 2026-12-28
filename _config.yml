@@ -1,17 +1,47 @@
 title: freesite.cc.cd
+tagline: 免费资源信息分享站
 description: 分享知识和经验的小小站点，希望能在历史长河中激起一点微小的涟漪
 email: batterysuppliercn@gmail.com
 lang: zh-CN
+locale: zh_CN
 timezone: Asia/Shanghai
 url: "https://freesite.cc.cd"
 baseurl: ""
+image: /assets/images/home-hero.webp
+author:
+  name: freesite.cc.cd
+  email: batterysuppliercn@gmail.com
+twitter:
+  card: summary_large_image
 markdown: kramdown
-permalink: /:categories/:year/:month/:day/:title/
+permalink: /articles/:year/:month/:day/:title/
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+feed:
+  path: feed.xml
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      sitemap: true
+  - scope:
+      path: ""
+      type: pages
+    values:
+      sitemap: true
 exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
   - vendor
+  - docs
+  - scripts
+  - _local_preview
+  - assets/images/damascus-pattern.png
+  - assets/images/home-hero.jpg
+  - assets/images/金属粉末素材.png
