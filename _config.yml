@@ -1,10 +1,10 @@
 title: freesite.cc.cd
-description: 分享知识和经验的小站站，希望能在历史长河中激起一圈圈微小的涟漪
-email: contact@freesite.cc.cd
+description: 分享知识和经验的小小站点，希望能在历史长河中激起一点微小的涟漪
+email: batterysuppliercn@gmail.com
 lang: zh-CN
 timezone: Asia/Shanghai
-url: "https://johnjoe666.github.io"
-baseurl: "/261226blog"
+url: ""https://freesite.cc.cd"
+baseurl: ""
 markdown: kramdown
 permalink: /:categories/:year/:month/:day/:title/
 plugins:
