@@ -3,7 +3,7 @@ description: 分享知识和经验的小小站点，希望能在历史长河中�
 email: batterysuppliercn@gmail.com
 lang: zh-CN
 timezone: Asia/Shanghai
-url: ""https://freesite.cc.cd"
+url: "https://freesite.cc.cd"
 baseurl: ""
 markdown: kramdown
 permalink: /:categories/:year/:month/:day/:title/
